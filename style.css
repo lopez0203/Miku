@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    100%{
+        opacity: 1;
+    }
+
+    
+}
+@keyframes fadeOut{
+    0%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    100%{
+        opacity: 0;
+    }
+
+    
+}
+
+:root{
+    --color-1: #1282A2;
+    --color-2: #034078;
+    --color-3: #001F54;
+    --color-4: #0A1128;
+    --color-5: #FEFCFB;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(images/fondo.webp);
+    background-size: cover;
+}
+
+.container{
+    border: 2px solid white;
+    width: 75%;
+    height: 75%;
+    border-radius: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-4);
+}
+
+#imgMiku{
+    width: 50%;
+    position: relative;
+}
+
+#textMiku{
+    font-size: 2rem;
+    color: white;
+}
+
+#imgRamo{
+    width: 15rem;
+    position: absolute;
+    left: 8rem;
+    bottom: 1rem;
+}
+
+#imgGoldfish{
+    width: 20rem;
+    position: absolute;
+    right: 6rem;
+    top: 4rem;
+    z-index: 3;
+}
+
+#imgBurbujas{
+    width: 16rem;
+    position: absolute;
+    right: 11rem;
+    top: 8rem;
+    z-index: 2;
+}
+
+#container2{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 1rem;
+    opacity: 0;
+}
+
+#container2 p{
+    font-size: 1.2rem;
+}
+
+#imgHatsune2{
+    width: 100%;
+}
+
+#container-img{
+    width: 50rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+}
+
+#clickHere{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#clickHere a{
+    font-size: 4rem;
+    color: red;
+}
+
+@media (max-width: 682px){
+    #textMiku{
+    font-size: 1rem;
+    color: white;
+    text-align: center;
+}
+
+#imgRamo{
+    width: 10rem;
+    position: absolute;
+    left: 1rem;
+    bottom: 1rem;
+}
+
+#imgGoldfish{
+    width: 15rem;
+    position: absolute;
+    right: 0rem;
+    top: 4rem;
+    z-index: 3;
+}
+
+#imgBurbujas{
+    width: 10rem;
+    position: absolute;
+    right: 4rem;
+    top: 8rem;
+    z-index: 2;
+}
+#imgMiku{
+    width: 80%;
+    position: relative;
+}
+
+#container2{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 1rem;
+    opacity: 0;
+}
+
+#container2 p{
+    font-size: 0.6rem;
+}
+
+#imgHatsune2{
+    width: 100%;
+}
+
+#container-img{
+    width: 50rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+}
+
+#clickHere{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#clickHere a{
+    font-size: 4rem;
+    color: red;
+}
+}
