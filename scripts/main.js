@@ -2,24 +2,25 @@ const container1 = document.getElementById("container1");
 const container2 = document.getElementById("container2");
 const btn = document.getElementById("textMiku");
 const btnHere = document.getElementById("btnClickHere");
+const audio = document.getElementById("audio");
+
+audio.loop = true;
 
 if (btn && container1 && container2) {
     btn.addEventListener('click', (event) => {
         event.preventDefault();
+        audio.play();
         container1.style.animation = 'fadeOut 1s ease-in-out';
         setTimeout(() => {
             container1.style.display = 'none';
             container2.style.display = 'flex';
             container2.style.animation = 'fadeIn 1s ease-in-out';
             container2.style.opacity = '1';
+            
         }, 1000);
     });
 }
 
-let audio = document.getElementById("audio");
-
-audio.loop = true;
-audio.play();
 
 function mostrarAlerta(titulo, mensaje) {
     const modal = document.createElement('div');
